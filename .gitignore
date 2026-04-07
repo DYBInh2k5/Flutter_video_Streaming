@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.iml
+
+# Flutter/Dart build artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.metadata
+**/android/.gradle/
+**/android/local.properties
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+
+# Node.js backend
+video_streaming_backend/node_modules/
+video_streaming_backend/.env
+video_streaming_backend/npm-debug.log*
+video_streaming_backend/yarn-error.log*
+video_streaming_backend/pnpm-debug.log*
+
+# Logs
+*.log
